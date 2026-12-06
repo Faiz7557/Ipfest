@@ -10,7 +10,7 @@ Semua **12 × 11 = 132 pasangan unik** dari dua file lanskap mendapat satu ranca
 
 Booklet mewajibkan tim **memilih satu chamber** untuk abstrak. Komponen dari chamber lain bisa memperkuat alur kerja. Fokus chamber ditentukan oleh keputusan dan hasil yang diuji. Penggabungan yang tinggal mengulang dua nama untuk satu model diberi penalti pada pembeda. Penggabungan yang memerlukan dua data tanpa padanan aset dan waktu diberi penalti pada kesiapan data.
 
-Sumber dasar: [Peta case dan rujukan booklet penyisihan](../KB_IPFEST2027_Hackathon/00_lomba_dan_case/02_peta_case_dan_chamber.md), [12 kandidat Chamber 2](../KB_IPFEST2027_Hackathon/03_chamber2_asset_integrity/01_lanskap_teknis_dan_kandidat_masalah.md#10-kandidat-problem-framing-12-kandidat-diurutkan-dari-paling-layak-untuk-mahasiswa-s1-sekitar-enam-minggu-data-publik), [11 kandidat Chamber 3](../KB_IPFEST2027_Hackathon/04_chamber3_low_carbon/01_lanskap_teknis_dan_kandidat_masalah.md), [katalog data Chamber 2](../KB_IPFEST2027_Hackathon/03_chamber2_asset_integrity/02_katalog_dataset.md), dan [katalog data Chamber 3](../KB_IPFEST2027_Hackathon/04_chamber3_low_carbon/02_katalog_dataset.md).
+Sumber dasar: [Peta case dan rujukan booklet penyisihan](../00_lomba_dan_case/02_peta_case_dan_chamber.md), [12 kandidat Chamber 2](../03_chamber2_asset_integrity/01_lanskap_teknis_dan_kandidat_masalah.md#10-kandidat-problem-framing-12-kandidat-diurutkan-dari-paling-layak-untuk-mahasiswa-s1-sekitar-enam-minggu-data-publik), [11 kandidat Chamber 3](../04_chamber3_low_carbon/01_lanskap_teknis_dan_kandidat_masalah.md), [katalog data Chamber 2](../03_chamber2_asset_integrity/02_katalog_dataset.md), dan [katalog data Chamber 3](../04_chamber3_low_carbon/02_katalog_dataset.md).
 
 ## Rubrik dan cara membaca skor
 
