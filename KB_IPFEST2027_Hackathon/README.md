@@ -43,7 +43,7 @@ Catatan riset rinci di folder 01 sampai 05 dibuka saat butuh sumber, tautan, ata
 
 ### 02 sampai 04: tiga chamber
 
-Setiap chamber punya dua berkas dengan nama yang sama.
+Setiap chamber punya dua berkas dengan nama yang sama. Chamber 2 punya berkas tambahan [03_K3_SLB_mekanisme_realisasi_masalah.md](03_chamber2_asset_integrity/03_K3_SLB_mekanisme_realisasi_masalah.md) (9 Des 2026): kinerja K3 SLB vs IOGP, failure mode dominan, mekanisme vs realisasi, dan tiga kandidat masalah ML. Catatan kerjanya ada di `03_chamber2_asset_integrity/_kerja_K3_SLB/`.
 
 | Folder | `01_lanskap_teknis_dan_kandidat_masalah.md` | `02_katalog_dataset.md` |
 |---|---|---|
